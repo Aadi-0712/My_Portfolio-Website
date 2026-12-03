@@ -1,0 +1,25 @@
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-4);
+}
+
+.skills__group {
+  padding: var(--space-5);
+  transition: border-color var(--dur) ease;
+}
+
+.skills__group:hover {
+  border-color: #45454b;
+}
+
+.skills__title {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-body);
+  font-weight: 600;
+}
+
+.skills__note {
+  color: var(--accent);
+  font-size: 0.75rem;
+}
